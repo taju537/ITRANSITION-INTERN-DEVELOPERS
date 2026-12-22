@@ -1,0 +1,13 @@
+{
+  "name": "task3-lcm-http-service",
+  "version": "1.0.0",
+  "private": true,
+  "main": "Task3/server.js",
+  "scripts": {
+    "start": "node Task3/server.js",
+    "test": "node --test Task3/lcm.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
